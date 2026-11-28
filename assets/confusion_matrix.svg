@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="490" viewBox="0 0 720 490" role="img" aria-label="Confusion matrix: actual no tumour 14 no tumour and 6 tumour; actual tumour 3 no tumour and 28 tumour">
+<rect width="720" height="490" fill="#fff"/>
+<text x="360" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="25" fill="#1f2937">Test-set confusion matrix</text>
+<text x="435" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#334155">Predicted label</text>
+<text x="355" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#334155">No tumour</text>
+<text x="555" y="132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#334155">Tumour</text>
+<text x="45" y="292" font-family="Arial,sans-serif" font-size="17" fill="#334155" transform="rotate(-90 45 292)">Actual label</text>
+<text x="220" y="238" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#334155">No tumour</text>
+<text x="220" y="369" text-anchor="end" font-family="Arial,sans-serif" font-size="16" fill="#334155">Tumour</text>
+<rect x="255" y="155" width="180" height="125" rx="8" fill="#a7c8df"/><rect x="445" y="155" width="180" height="125" rx="8" fill="#e7b5ac"/>
+<rect x="255" y="290" width="180" height="125" rx="8" fill="#e7b5ac"/><rect x="445" y="290" width="180" height="125" rx="8" fill="#78b49e"/>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="40" fill="#142537" text-anchor="middle"><text x="345" y="226">14</text><text x="535" y="226">6</text><text x="345" y="361">3</text><text x="535" y="361">28</text></g>
+<text x="360" y="460" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#475569">Counts reproduced from the original notebook (51 test images)</text>
+</svg>
