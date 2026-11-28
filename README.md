@@ -71,7 +71,8 @@ requirements.txt
 .gitignore
 assets/confusion_matrix.png
 ```
+## Project Context
 
-## Acknowledgement
+This project was developed as part of the Applied Data Science and Machine Learning programme offered by IITM Pravartak and TalentSprint.
 
-Based on the Brain Tumor Classification mini-project from the Applied Data Science and Machine Learning programme at IITM Pravartak and TalentSprint. This repository documents the author's implementation and evaluation.
+The implementation covers the complete deep learning workflow, including MRI image preprocessing, AlexNet model development, training and performance evaluation using PyTorch.
