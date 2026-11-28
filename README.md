@@ -27,7 +27,7 @@ Rows are actual classes; columns are predicted classes.
 | No tumour | 14 | 6 |
 | Tumour | 3 | 28 |
 
-![Confusion matrix reconstructed from the original notebook's printed counts](assets/confusion_matrix.png)
+![Confusion matrix reconstructed from the original notebook's printed counts](assets/confusion_matrix.svg)
 
 **Interpretation:** In the recorded test set, the classifier missed 3 of 31 tumour-positive images and incorrectly labelled 6 of 20 no-tumour images as tumour. These are results from a small educational dataset, not estimates of clinical performance.
 
